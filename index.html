@@ -30,6 +30,15 @@ h1{font:inherit;font-size:1em;white-space:pre-wrap}
 .item{margin:.9em 0 0}
 a{color:var(--g);text-decoration:none;border-bottom:1px dotted var(--gd)}
 a:hover,a:focus{background:var(--g);color:#001a08;text-shadow:none;outline:none}
+/* flicker on the four main links so they are easy to find */
+@keyframes fl{0%,18%,22%,62%,66%,100%{opacity:1;text-shadow:0 0 6px rgba(51,255,102,.75)}
+20%{opacity:.35;text-shadow:none}21%{opacity:.9}64%{opacity:.5;text-shadow:none}65%{opacity:1}
+80%{opacity:.8}82%{opacity:1}}
+#k1,#k2,#k3,#k4{animation:fl 3.1s linear infinite}
+#k2{animation-duration:3.7s;animation-delay:-1.2s}
+#k3{animation-duration:2.6s;animation-delay:-.7s}
+#k4{animation-duration:4.3s;animation-delay:-2.1s}
+#k1:hover,#k1:focus,#k2:hover,#k2:focus,#k3:hover,#k3:focus,#k4:hover,#k4:focus{animation:none;opacity:1}
 .key{display:inline-block;min-width:3ch}
 .row{display:grid;grid-template-columns:3.6ch 1fr;column-gap:1ch}
 .row .body{min-width:0}
@@ -45,7 +54,7 @@ a:hover,a:focus{background:var(--g);color:#001a08;text-shadow:none;outline:none}
   transform:translate(-50%,112%);transform-origin:50% 100%;will-change:transform;visibility:hidden;
   filter:saturate(.92) contrast(1.06) drop-shadow(0 0 22px rgba(51,255,102,.35))}
 @media (max-width:560px){body{font-size:18px}}
-@media (prefers-reduced-motion:reduce){.p{animation:none;opacity:1}.cursor,body:after{animation:none}}
+@media (prefers-reduced-motion:reduce){.p{animation:none;opacity:1}.cursor,body:after{animation:none}#k1,#k2,#k3,#k4{animation:none}}
 </style>
 </head>
 <body>
