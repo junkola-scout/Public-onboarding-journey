@@ -75,7 +75,7 @@ V0.1  ·  FOUR PAGES  ·  NO BACKEND  ·  ALL FILES IN THIS FOLDER</h1>
 <pre class="sec p" style="--i:5">&gt; LS /PAGES</pre>
 
 <div class="item p" style="--i:6"><div class="row"><span class="key">[1]</span><div class="body">
-<a href="1-signupwidget.html" id="k1">1-signupwidget.html</a>   <span class="dim">SIGN-UP WIDGET (MODAL)</span><br>
+<a href="1-signupwidget.html" id="k1" target="_blank" rel="noopener">1-signupwidget.html</a>   <span class="dim">SIGN-UP WIDGET (MODAL)</span><br>
 <span class="dim">Lives on junkola.ai and junkola.ai/scout. "Sign up now" opens a modal: name + email.</span><br>
 <span class="dimmer">DEEP LINK  </span><a href="1-signupwidget.html#signup">1-signupwidget.html#signup</a> <span class="dimmer">(opens the modal on load)</span><br>
 <span class="dimmer">HOOKS      </span>data-junkola-signup on any button · window.JunkolaSignup.open()<br>
@@ -83,7 +83,7 @@ V0.1  ·  FOUR PAGES  ·  NO BACKEND  ·  ALL FILES IN THIS FOLDER</h1>
 </div></div></div>
 
 <div class="item p" style="--i:7"><div class="row"><span class="key">[2]</span><div class="body">
-<a href="2-email.html" id="k2">2-email.html</a>   <span class="dim">VERIFICATION EMAIL</span><br>
+<a href="2-email.html" id="k2" target="_blank" rel="noopener">2-email.html</a>   <span class="dim">VERIFICATION EMAIL</span><br>
 <span class="dim">Email-safe HTML (tables, inline styles). Code panel plus a one-tap button. Plain-text version in a comment at the bottom.</span><br>
 <span class="dimmer">MERGE      </span>first_name · code · email · verify_url<br>
 <span class="dimmer">BUTTON URL </span>https://www.junkola.ai/verify?email=&lt;email&gt;&amp;code=&lt;code&gt;<br>
@@ -91,7 +91,7 @@ V0.1  ·  FOUR PAGES  ·  NO BACKEND  ·  ALL FILES IN THIS FOLDER</h1>
 </div></div></div>
 
 <div class="item p" style="--i:8"><div class="row"><span class="key">[3]</span><div class="body">
-<a href="3-verify.html?email=jane@acme.com" id="k3">3-verify.html</a>   <span class="dim">ENTER VERIFICATION CODE</span><br>
+<a href="3-verify.html?email=jane@acme.com" id="k3" target="_blank" rel="noopener">3-verify.html</a>   <span class="dim">ENTER VERIFICATION CODE</span><br>
 <span class="dim">Six code cells, paste and autofill, resend with cooldown, wrong/expired states. Laser-sweep intro.</span><br>
 <span class="dimmer">TRY IT     </span><a href="3-verify.html?email=jane@acme.com">type the code by hand</a> · <a href="3-verify.html?email=jane@acme.com&amp;code=483921">arrive from the email button</a><br>
 <span class="dimmer">PARAMS     </span>email, code  <span class="dimmer">(both removed from the address bar on load)</span><br>
@@ -99,7 +99,7 @@ V0.1  ·  FOUR PAGES  ·  NO BACKEND  ·  ALL FILES IN THIS FOLDER</h1>
 </div></div></div>
 
 <div class="item p" style="--i:9"><div class="row"><span class="key">[4]</span><div class="body">
-<a href="4-create-password.html?email=jane@acme.com" id="k4">4-create-password.html</a>   <span class="dim">CREATE PASSWORD</span><br>
+<a href="4-create-password.html?email=jane@acme.com" id="k4" target="_blank" rel="noopener">4-create-password.html</a>   <span class="dim">CREATE PASSWORD</span><br>
 <span class="dim">One field, show/hide, live strength meter. First-time creation only; set, change and reset are post-login.</span><br>
 <span class="dimmer">PARAMS     </span>email  <span class="dimmer">(removed from the address bar on load)</span><br>
 <span class="dimmer">CONFIG     </span>createEndpoint, nextUrl, signupUrl, termsUrl, privacyUrl, minLength
@@ -170,7 +170,7 @@ setTimeout(function(){document.querySelectorAll('.p').forEach(function(e){e.styl
 document.addEventListener('keydown',function(e){
   if(e.ctrlKey||e.metaKey||e.altKey) return;
   var el=document.getElementById('k'+e.key);
-  if(el){ location.href=el.href; }
+  if(el){ window.open(el.href,"_blank","noopener"); }
 });
 </script>
 </body>
